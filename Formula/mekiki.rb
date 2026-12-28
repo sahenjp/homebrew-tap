@@ -6,22 +6,22 @@
 class Mekiki < Formula
   desc "Read-only supply-chain gate for choosing and verifying open-source packages"
   homepage "https://github.com/sahenjp/mekiki"
-  version "2026.12.9"
+  version "2026.12.10"
   license "MIT"
 
   on_macos do
     depends_on arch: :arm64
     url "https://github.com/sahenjp/mekiki/releases/download/v#{version}/mekiki-v#{version}-aarch64-apple-darwin.tar.gz"
-    sha256 "56686eab53519e961343227efd76957850d8e5620e987054c0dce58ce1ad8adf"
+    sha256 "5a9608e05c9ffbbd31c09dbe80ad37c5302dd348093d56857ea459cf1cd20ead"
   end
 
   on_linux do
     if Hardware::CPU.intel?
       url "https://github.com/sahenjp/mekiki/releases/download/v#{version}/mekiki-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "f0867a6486e9939361d341b7b4eec1c0a7d51bf1e6e01dc91c571bb7c8bb6f6a"
+      sha256 "2a3ba6863264366a5a442f2a1bcb2a79da070d06c5531a06aac87c217b1e5afa"
     else
       url "https://github.com/sahenjp/mekiki/releases/download/v#{version}/mekiki-v#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "7518b297834ebfe88206bbeccd442c54a9d869b2a441e7520b84c0651fe934ef"
+      sha256 "c43cc8815cbcbe3c07c745aa366716f7d5f480df591cf53220d50cba40cba560"
     end
   end
 
